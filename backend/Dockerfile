@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 # Dépendances installées avec uv à partir de uv.lock (versions et empreintes figées).
 # uv n'est monté que le temps de l'installation : il ne reste pas dans l'image.
